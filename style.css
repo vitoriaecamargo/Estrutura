@@ -1,0 +1,39 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0; 
+    padding: 0;
+}
+
+header { 
+    background: rgb(20, 50, 184);
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebrar para outra linha se faltar espaço */
+    justify-content: center; /* Centraliza os blocos */
+    gap: 20px; /* Espaço entre os blocos */
+    padding: 20px;
+}
+
+.bloco {
+    background: rgb(64, 109, 231);
+    padding: 15px;
+    border: 1px solid #000;
+    width: 250px; /* Largura fixa para alinharem lado a lado */
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 5px; /* Opcional: cantos arredondados */
+}
+
+.bloco img {
+    display: block;
+    margin: 10px auto;
+    width: 100%; /* Faz a imagem ocupar toda a largura do bloco */
+    height: 100;
+}
+
+
