@@ -8,8 +8,43 @@ header {
     background: rgb(20, 50, 184);
     color: white;
     padding: 10px 0;
-    text-align: center;
+    display: flex;
+    justify-content: space-between; /*a direita*/
+    align-items: center; /*a linha os itens verticalmente ao centro*/
+
 }
+
+h1{
+    margin: 10;
+    text-align:center;
+}
+
+    .logo{
+        row-gap: 0px;
+        width: 100px;
+        height: 65px;
+        display: flex;
+        position: relative;
+    }
+
+    .menu-direita ul{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    .menu-direita a{
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    a:hover {
+        color: gray;
+    }
 
 main {
     display: flex;
@@ -17,6 +52,20 @@ main {
     justify-content: center; /* Centraliza os blocos */
     gap: 20px; /* Espaço entre os blocos */
     padding: 20px;
+}
+
+.inicio{
+    margin:0px;
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(45deg, #6666d1, #102150, #0f3460);
+    background-size: 100% 100%;
+    animation: gradientAnimation 25s ease infinite; /*aplica a animação*/
+    overflow: hidden; /*centraliza o conteudo*/
+    text-align: center;
+
 }
 
 .bloco {
@@ -34,6 +83,36 @@ main {
     margin: 10px auto;
     width: 100%; /* Faz a imagem ocupar toda a largura do bloco */
     height: 100;
+}
+
+.bloco-inicio h2{
+    font-size:80px;
+    color: azure;
+    animation: slideInUp 10s ease-out;
+    text-shadow: 5px 6px 8px rgba(0,0,0, 0.7);
+    margin-bottom: 10px;
+
+}/*animações*/
+
+button {
+    background-color:rgb(42, 86, 204);
+    color:wheat;
+    border: none;
+    border-radius: 5px;
+    padding:10px 15px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover {
+    background:rgb(20, 50, 184);
+}
+footer{
+    background-color:rgb(20, 50, 184);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    color: aliceblue;
+    font-size: 14px;
 }
 
 
